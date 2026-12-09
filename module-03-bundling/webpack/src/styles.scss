@@ -1,0 +1,22 @@
+$background: #f1f8ff;
+$ink: #14365e;
+
+body {
+  margin: 0;
+  background: $background;
+  color: $ink;
+  font-family: system-ui, sans-serif;
+}
+
+.greeting {
+  display: grid;
+  min-height: 100vh;
+  place-content: center;
+  justify-items: center;
+  gap: 1.25rem;
+
+  h1 {
+    margin: 0;
+    font-size: clamp(2rem, 8vw, 4rem);
+  }
+}
