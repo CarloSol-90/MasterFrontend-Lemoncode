@@ -1,3 +1,6 @@
+:root {
+  --font-family: Helvetica, 'Helvetica Neue', Arial, sans-serif;
+}
 * {
   box-sizing: border-box;
 }
@@ -5,9 +8,7 @@ body {
   margin: 0;
   background: #faf9f3;
   color: #193e31;
-  font:
-    500 15px 'Manrope Variable',
-    sans-serif;
+  font: 500 15px var(--font-family);
 }
 .wrap {
   width: min(1120px, 92%);
@@ -42,9 +43,7 @@ strong,
 h1,
 h2,
 h3 {
-  font:
-    600 26px 'Fraunces',
-    serif;
+  font: 600 26px var(--font-family);
   margin: 0;
   letter-spacing: -0.03em;
 }
@@ -63,9 +62,7 @@ strong svg {
 }
 a,
 button {
-  font:
-    700 14px 'Manrope Variable',
-    sans-serif;
+  font: 700 14px var(--font-family);
   cursor: pointer;
   color: #285d45;
   background: none;
@@ -126,9 +123,7 @@ select,
   border: 1px solid #d5dad3;
   border-radius: 10px;
   padding: 0 12px;
-  font:
-    500 14px 'Manrope Variable',
-    sans-serif;
+  font: 500 14px var(--font-family);
 }
 label input,
 label select {
@@ -187,9 +182,7 @@ h3 {
   overflow-wrap: anywhere;
 }
 small {
-  font:
-    750 13px 'Manrope Variable',
-    sans-serif;
+  font: 750 13px var(--font-family);
   letter-spacing: 0;
   border-radius: 20px;
   background: #e6efdf;
